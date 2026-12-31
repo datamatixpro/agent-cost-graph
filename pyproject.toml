@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-cost-graph"
+version = "1.0.0"
+description = "Zero-dependency AI Agent Architecture & Token-Bleed Auditor with interactive cost graphs and CI/CD budget gating."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Datamatix.pro", email = "info@datamatix.pro" }
+]
+keywords = [
+  "ai-agents",
+  "llm-cost",
+  "finops",
+  "agent-architecture",
+  "token-optimization",
+  "developer-tools",
+  "mcp",
+  "datamatix"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: System :: Monitoring"
+]
+
+[project.urls]
+Homepage = "https://datamatix.pro"
+Repository = "https://github.com/datamatixpro/agent-cost-graph"
+Issues = "https://github.com/datamatixpro/agent-cost-graph/issues"
+
+[project.scripts]
+cost-graph = "agent_cost_graph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
